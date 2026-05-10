@@ -1,0 +1,692 @@
+{
+  "hotels": [
+    {
+      "id": "1",
+      "name": "Grand Meridian Hotel",
+      "city": "New York",
+      "location": "Manhattan, NY",
+      "description": "Experience luxury in the heart of Manhattan with stunning skyline views, world-class amenities, and impeccable service. Our hotel offers elegantly appointed rooms, a rooftop pool, and gourmet dining options.",
+      "images": [
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800",
+        "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800",
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800",
+        "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800",
+        "https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800"
+      ],
+      "price": 299,
+      "rating": 4.8,
+      "reviewCount": 1250,
+      "stars": 5,
+      "amenities": ["wifi", "pool", "gym", "spa", "restaurant", "parking", "ac", "breakfast"],
+      "rooms": [
+        {
+          "id": "r1",
+          "name": "Deluxe King Room",
+          "type": "deluxe",
+          "capacity": 2,
+          "price": 299,
+          "size": "45 sqm",
+          "beds": "1 King Bed",
+          "amenities": ["wifi", "ac", "tv", "minibar", "safe"],
+          "available": 5,
+          "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800"
+        },
+        {
+          "id": "r2",
+          "name": "Executive Suite",
+          "type": "suite",
+          "capacity": 3,
+          "price": 499,
+          "size": "75 sqm",
+          "beds": "1 King Bed + Sofa Bed",
+          "amenities": ["wifi", "ac", "tv", "minibar", "safe", "balcony", "lounge"],
+          "available": 2,
+          "image": "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800"
+        },
+        {
+          "id": "r3",
+          "name": "Presidential Suite",
+          "type": "presidential",
+          "capacity": 4,
+          "price": 899,
+          "size": "150 sqm",
+          "beds": "2 King Beds",
+          "amenities": ["wifi", "ac", "tv", "minibar", "safe", "balcony", "lounge", "kitchen", "butler"],
+          "available": 1,
+          "image": "https://images.unsplash.com/photo-1618773928121-c32262e2cfa3?w=800"
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev1",
+          "user": "Sarah M.",
+          "rating": 5,
+          "date": "2024-01-15",
+          "comment": "Absolutely stunning hotel! The views from our room were breathtaking. Staff went above and beyond to make our anniversary special.",
+          "avatar": "https://i.pravatar.cc/100?img=1"
+        },
+        {
+          "id": "rev2",
+          "user": "James K.",
+          "rating": 4,
+          "date": "2024-01-10",
+          "comment": "Great location and beautiful property. The pool area could use a bit more shade but overall excellent experience.",
+          "avatar": "https://i.pravatar.cc/100?img=2"
+        },
+        {
+          "id": "rev3",
+          "user": "Emily R.",
+          "rating": 5,
+          "date": "2024-01-05",
+          "comment": "Perfect business trip accommodation. The executive lounge is fantastic and the service is impeccable.",
+          "avatar": "https://i.pravatar.cc/100?img=3"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "The Ritz-Carlton",
+      "city": "New York",
+      "location": "Central Park South, NY",
+      "description": "Iconic luxury hotel overlooking Central Park with legendary service, fine dining, and sophisticated accommodations.",
+      "images": [
+        "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800",
+        "https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=800",
+        "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=800",
+        "https://images.unsplash.com/photo-1568084680786-a84f91d8153c?w=800",
+        "https://images.unsplash.com/photo-1584132967334-10e028bd6997?w=800"
+      ],
+      "price": 650,
+      "rating": 4.9,
+      "reviewCount": 2340,
+      "stars": 5,
+      "amenities": ["wifi", "pool", "gym", "spa", "restaurant", "parking", "ac", "breakfast", "concierge"],
+      "rooms": [
+        {
+          "id": "r4",
+          "name": "Park View Room",
+          "type": "deluxe",
+          "capacity": 2,
+          "price": 650,
+          "size": "50 sqm",
+          "beds": "1 Queen Bed",
+          "amenities": ["wifi", "ac", "tv", "minibar", "safe"],
+          "available": 8,
+          "image": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800"
+        },
+        {
+          "id": "r5",
+          "name": "Central Park Suite",
+          "type": "suite",
+          "capacity": 3,
+          "price": 1200,
+          "size": "95 sqm",
+          "beds": "1 King Bed",
+          "amenities": ["wifi", "ac", "tv", "minibar", "safe", "lounge", "dining"],
+          "available": 3,
+          "image": "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800"
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev4",
+          "user": "Michael T.",
+          "rating": 5,
+          "date": "2024-01-20",
+          "comment": "The epitome of luxury. Every detail was perfect and the staff remembered our preferences from our last visit.",
+          "avatar": "https://i.pravatar.cc/100?img=4"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Oceanview Resort",
+      "city": "Miami",
+      "location": "South Beach, FL",
+      "description": "Beachfront paradise with direct ocean access, infinity pool, and vibrant South Beach atmosphere.",
+      "images": [
+        "https://images.unsplash.com/photo-1571003123894-1f0598d23b9e?w=800",
+        "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800",
+        "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?w=800",
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800",
+        "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800"
+      ],
+      "price": 349,
+      "rating": 4.6,
+      "reviewCount": 890,
+      "stars": 4,
+      "amenities": ["wifi", "pool", "gym", "spa", "restaurant", "parking", "ac", "breakfast", "beach"],
+      "rooms": [
+        {
+          "id": "r6",
+          "name": "Ocean View Room",
+          "type": "deluxe",
+          "capacity": 2,
+          "price": 349,
+          "size": "40 sqm",
+          "beds": "1 King Bed",
+          "amenities": ["wifi", "ac", "tv", "balcony"],
+          "available": 12,
+          "image": "https://images.unsplash.com/photo-1602002418816-5c0aeef426aa?w=800"
+        },
+        {
+          "id": "r7",
+          "name": "Beachfront Suite",
+          "type": "suite",
+          "capacity": 4,
+          "price": 599,
+          "size": "80 sqm",
+          "beds": "2 Queen Beds",
+          "amenities": ["wifi", "ac", "tv", "balcony", "lounge"],
+          "available": 4,
+          "image": "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800"
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev5",
+          "user": "Lisa W.",
+          "rating": 5,
+          "date": "2024-01-18",
+          "comment": "Best beach hotel experience! The direct beach access and pool setup are perfect for families.",
+          "avatar": "https://i.pravatar.cc/100?img=5"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Urban Boutique Hotel",
+      "city": "Los Angeles",
+      "location": "Hollywood, CA",
+      "description": "Trendy boutique hotel in the heart of Hollywood with rooftop bar, modern design, and celebrity spotting opportunities.",
+      "images": [
+        "https://images.unsplash.com/photo-1618773928121-c32262e2cfa3?w=800",
+        "https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=800",
+        "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800",
+        "https://images.unsplash.com/photo-1584132967334-10e028bd6997?w=800",
+        "https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800"
+      ],
+      "price": 225,
+      "rating": 4.4,
+      "reviewCount": 567,
+      "stars": 4,
+      "amenities": ["wifi", "gym", "restaurant", "parking", "ac", "bar"],
+      "rooms": [
+        {
+          "id": "r8",
+          "name": "Hollywood Queen",
+          "type": "standard",
+          "capacity": 2,
+          "price": 225,
+          "size": "35 sqm",
+          "beds": "1 Queen Bed",
+          "amenities": ["wifi", "ac", "tv"],
+          "available": 15,
+          "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800"
+        },
+        {
+          "id": "r9",
+          "name": "Skyline Studio",
+          "type": "suite",
+          "capacity": 2,
+          "price": 375,
+          "size": "55 sqm",
+          "beds": "1 King Bed",
+          "amenities": ["wifi", "ac", "tv", "kitchenette", "balcony"],
+          "available": 6,
+          "image": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800"
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev6",
+          "user": "David H.",
+          "rating": 4,
+          "date": "2024-01-12",
+          "comment": "Cool atmosphere and great rooftop bar. Rooms are stylish and comfortable.",
+          "avatar": "https://i.pravatar.cc/100?img=6"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Seaside Inn",
+      "city": "San Diego",
+      "location": "Coronado, CA",
+      "description": "Charming coastal inn with stunning bay views, private beach access, and laid-back California vibe.",
+      "images": [
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800",
+        "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800",
+        "https://images.unsplash.com/photo-1571003123894-1f0598d23b9e?w=800",
+        "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800",
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800"
+      ],
+      "price": 189,
+      "rating": 4.5,
+      "reviewCount": 720,
+      "stars": 3,
+      "amenities": ["wifi", "pool", "restaurant", "parking", "ac", "breakfast", "beach"],
+      "rooms": [
+        {
+          "id": "r10",
+          "name": "Bay View Room",
+          "type": "standard",
+          "capacity": 2,
+          "price": 189,
+          "size": "30 sqm",
+          "beds": "1 Queen Bed",
+          "amenities": ["wifi", "ac", "tv"],
+          "available": 20,
+          "image": "https://images.unsplash.com/photo-1602002418816-5c0aeef426aa?w=800"
+        },
+        {
+          "id": "r11",
+          "name": "Beachfront King",
+          "type": "deluxe",
+          "capacity": 2,
+          "price": 259,
+          "size": "45 sqm",
+          "beds": "1 King Bed",
+          "amenities": ["wifi", "ac", "tv", "balcony"],
+          "available": 8,
+          "image": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800"
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev7",
+          "user": "Jennifer L.",
+          "rating": 5,
+          "date": "2024-01-08",
+          "comment": "Perfect weekend getaway! The beach is steps away and the breakfast is amazing.",
+          "avatar": "https://i.pravatar.cc/100?img=7"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Metropolitan Tower",
+      "city": "Chicago",
+      "location": "The Loop, IL",
+      "description": "Modern high-rise hotel in downtown Chicago with panoramic city views, rooftop restaurant, and convenient transit access.",
+      "images": [
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800",
+        "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800",
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800",
+        "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800",
+        "https://images.unsplash.com/photo-1584132967334-10e028bd6997?w=800"
+      ],
+      "price": 275,
+      "rating": 4.7,
+      "reviewCount": 1100,
+      "stars": 4,
+      "amenities": ["wifi", "gym", "restaurant", "parking", "ac", "bar", "concierge"],
+      "rooms": [
+        {
+          "id": "r12",
+          "name": "City View Room",
+          "type": "standard",
+          "capacity": 2,
+          "price": 275,
+          "size": "38 sqm",
+          "beds": "1 Queen Bed",
+          "amenities": ["wifi", "ac", "tv"],
+          "available": 18,
+          "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800"
+        },
+        {
+          "id": "r13",
+          "name": "Skyline Suite",
+          "type": "suite",
+          "capacity": 3,
+          "price": 450,
+          "size": "70 sqm",
+          "beds": "1 King Bed + Sofa",
+          "amenities": ["wifi", "ac", "tv", "lounge", "kitchenette"],
+          "available": 5,
+          "image": "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800"
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev8",
+          "user": "Robert C.",
+          "rating": 5,
+          "date": "2024-01-22",
+          "comment": "Incredible views of the city skyline! The rooftop restaurant is a must-visit.",
+          "avatar": "https://i.pravatar.cc/100?img=8"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Mountain Lodge",
+      "city": "Denver",
+      "location": "LoDo, Denver, CO",
+      "description": "Rustic-chic hotel at the base of the Rockies with craft brewery, mountain views, and adventure-ready amenities.",
+      "images": [
+        "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800",
+        "https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800",
+        "https://images.unsplash.com/photo-1618773928121-c32262e2cfa3?w=800",
+        "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800",
+        "https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=800"
+      ],
+      "price": 199,
+      "rating": 4.6,
+      "reviewCount": 650,
+      "stars": 4,
+      "amenities": ["wifi", "gym", "restaurant", "parking", "ac", "breakfast"],
+      "rooms": [
+        {
+          "id": "r14",
+          "name": "Mountain View Room",
+          "type": "standard",
+          "capacity": 2,
+          "price": 199,
+          "size": "35 sqm",
+          "beds": "1 Queen Bed",
+          "amenities": ["wifi", "ac", "tv"],
+          "available": 12,
+          "image": "https://images.unsplash.com/photo-1602002418816-5c0aeef426aa?w=800"
+        },
+        {
+          "id": "r15",
+          "name": "Cabin Suite",
+          "type": "suite",
+          "capacity": 4,
+          "price": 349,
+          "size": "65 sqm",
+          "beds": "2 Queen Beds",
+          "amenities": ["wifi", "ac", "tv", "fireplace", "balcony"],
+          "available": 3,
+          "image": "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800"
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev9",
+          "user": "Amanda B.",
+          "rating": 4,
+          "date": "2024-01-14",
+          "comment": "Great location for exploring Denver. The in-house brewery is excellent!",
+          "avatar": "https://i.pravatar.cc/100?img=9"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Waterfront Grand",
+      "city": "Seattle",
+      "location": "Downtown Waterfront, WA",
+      "description": "Elegant waterfront hotel with stunning Puget Sound views, ferry access, and Pacific Northwest charm.",
+      "images": [
+        "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800",
+        "https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=800",
+        "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=800",
+        "https://images.unsplash.com/photo-1568084680786-a84f91d8153c?w=800",
+        "https://images.unsplash.com/photo-1584132967334-10e028bd6997?w=800"
+      ],
+      "price": 289,
+      "rating": 4.7,
+      "reviewCount": 890,
+      "stars": 4,
+      "amenities": ["wifi", "gym", "restaurant", "parking", "ac", "breakfast", "pool"],
+      "rooms": [
+        {
+          "id": "r16",
+          "name": "Waterfront Room",
+          "type": "deluxe",
+          "capacity": 2,
+          "price": 289,
+          "size": "42 sqm",
+          "beds": "1 King Bed",
+          "amenities": ["wifi", "ac", "tv", "view"],
+          "available": 10,
+          "image": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800"
+        },
+        {
+          "id": "r17",
+          "name": "Penthouse Suite",
+          "type": "presidential",
+          "capacity": 4,
+          "price": 750,
+          "size": "120 sqm",
+          "beds": "2 King Beds",
+          "amenities": ["wifi", "ac", "tv", "balcony", "lounge", "kitchen"],
+          "available": 1,
+          "image": "https://images.unsplash.com/photo-1618773928121-c32262e2cfa3?w=800"
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev10",
+          "user": "Chris P.",
+          "rating": 5,
+          "date": "2024-01-19",
+          "comment": "The views of the water and mountains are unforgettable. Staff was incredibly helpful.",
+          "avatar": "https://i.pravatar.cc/100?img=10"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Historic Plaza Hotel",
+      "city": "New Orleans",
+      "location": "French Quarter, LA",
+      "description": "Legendary historic hotel in the French Quarter with Southern charm, live jazz, and classic New Orleans elegance.",
+      "images": [
+        "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800",
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800",
+        "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800",
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800",
+        "https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800"
+      ],
+      "price": 245,
+      "rating": 4.8,
+      "reviewCount": 1450,
+      "stars": 4,
+      "amenities": ["wifi", "pool", "gym", "restaurant", "parking", "ac", "bar"],
+      "rooms": [
+        {
+          "id": "r18",
+          "name": "Courtyard Room",
+          "type": "standard",
+          "capacity": 2,
+          "price": 245,
+          "size": "35 sqm",
+          "beds": "1 Queen Bed",
+          "amenities": ["wifi", "ac", "tv"],
+          "available": 14,
+          "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800"
+        },
+        {
+          "id": "r19",
+          "name": "Royal Suite",
+          "type": "suite",
+          "capacity": 3,
+          "price": 425,
+          "size": "75 sqm",
+          "beds": "1 King Bed",
+          "amenities": ["wifi", "ac", "tv", "lounge", "balcony"],
+          "available": 4,
+          "image": "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800"
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev11",
+          "user": "Patricia G.",
+          "rating": 5,
+          "date": "2024-01-16",
+          "comment": "Absolute magic! The live jazz in the lobby and the courtyard made our trip unforgettable.",
+          "avatar": "https://i.pravatar.cc/100?img=11"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Pacific Heights Inn",
+      "city": "San Francisco",
+      "location": "Pacific Heights, CA",
+      "description": "Sophisticated hotel in prestigious Pacific Heights with Bay views, spa, and refined dining.",
+      "images": [
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800",
+        "https://images.unsplash.com/photo-1571003123894-1f0598d23b9e?w=800",
+        "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800",
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800",
+        "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800"
+      ],
+      "price": 389,
+      "rating": 4.9,
+      "reviewCount": 1680,
+      "stars": 5,
+      "amenities": ["wifi", "pool", "gym", "spa", "restaurant", "parking", "ac", "breakfast", "concierge"],
+      "rooms": [
+        {
+          "id": "r20",
+          "name": "Bay View Room",
+          "type": "deluxe",
+          "capacity": 2,
+          "price": 389,
+          "size": "45 sqm",
+          "beds": "1 King Bed",
+          "amenities": ["wifi", "ac", "tv", "view"],
+          "available": 8,
+          "image": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800"
+        },
+        {
+          "id": "r21",
+          "name": "Golden Gate Suite",
+          "type": "suite",
+          "capacity": 3,
+          "price": 650,
+          "size": "85 sqm",
+          "beds": "1 King Bed + Sofa",
+          "amenities": ["wifi", "ac", "tv", "balcony", "lounge", "view"],
+          "available": 3,
+          "image": "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800"
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev12",
+          "user": "Thomas N.",
+          "rating": 5,
+          "date": "2024-01-21",
+          "comment": "The most breathtaking views of the Golden Gate Bridge. The spa treatments are world-class.",
+          "avatar": "https://i.pravatar.cc/100?img=12"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "name": "Desert Oasis Resort",
+      "city": "Las Vegas",
+      "location": "Strip, NV",
+      "description": "Luxurious desert resort with stunning pools, world-famous entertainment, and endless amenities.",
+      "images": [
+        "https://images.unsplash.com/photo-1571003123894-1f0598d23b9e?w=800",
+        "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800",
+        "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?w=800",
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800",
+        "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800"
+      ],
+      "price": 179,
+      "rating": 4.3,
+      "reviewCount": 2100,
+      "stars": 4,
+      "amenities": ["wifi", "pool", "gym", "spa", "restaurant", "parking", "ac", "breakfast", "bar", "casino"],
+      "rooms": [
+        {
+          "id": "r22",
+          "name": "Strip View Room",
+          "type": "standard",
+          "capacity": 2,
+          "price": 179,
+          "size": "40 sqm",
+          "beds": "2 Queen Beds",
+          "amenities": ["wifi", "ac", "tv"],
+          "available": 50,
+          "image": "https://images.unsplash.com/photo-1602002418816-5c0aeef426aa?w=800"
+        },
+        {
+          "id": "r23",
+          "name": "Villa Suite",
+          "type": "villa",
+          "capacity": 6,
+          "price": 899,
+          "size": "200 sqm",
+          "beds": "3 King Beds",
+          "amenities": ["wifi", "ac", "tv", "pool", "kitchen", "butler"],
+          "available": 2,
+          "image": "https://images.unsplash.com/photo-1618773928121-c32262e2cfa3?w=800"
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev13",
+          "user": "Kevin S.",
+          "rating": 4,
+          "date": "2024-01-17",
+          "comment": "Amazing pool complex and great location on the Strip. Gets crowded on weekends but still fun.",
+          "avatar": "https://i.pravatar.cc/100?img=13"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "name": "Harbor View Hotel",
+      "city": "Boston",
+      "location": "Waterfront, MA",
+      "description": "Classic Boston hotel with harbor views, walking distance to historic sites, and New England charm.",
+      "images": [
+        "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800",
+        "https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=800",
+        "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=800",
+        "https://images.unsplash.com/photo-1568084680786-a84f91d8153c?w=800",
+        "https://images.unsplash.com/photo-1584132967334-10e028bd6997?w=800"
+      ],
+      "price": 329,
+      "rating": 4.6,
+      "reviewCount": 920,
+      "stars": 4,
+      "amenities": ["wifi", "gym", "restaurant", "parking", "ac", "breakfast", "bar"],
+      "rooms": [
+        {
+          "id": "r24",
+          "name": "Harbor Room",
+          "type": "deluxe",
+          "capacity": 2,
+          "price": 329,
+          "size": "38 sqm",
+          "beds": "1 King Bed",
+          "amenities": ["wifi", "ac", "tv", "view"],
+          "available": 12,
+          "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800"
+        },
+        {
+          "id": "r25",
+          "name": "Liberty Suite",
+          "type": "suite",
+          "capacity": 4,
+          "price": 525,
+          "size": "75 sqm",
+          "beds": "2 Queen Beds",
+          "amenities": ["wifi", "ac", "tv", "lounge", "view"],
+          "available": 4,
+          "image": "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800"
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rev14",
+          "user": "Nancy D.",
+          "rating": 5,
+          "date": "2024-01-13",
+          "comment": "Perfect location for exploring Boston on foot. The harbor views at breakfast are incredible.",
+          "avatar": "https://i.pravatar.cc/100?img=14"
+        }
+      ]
+    }
+  ]
+}
